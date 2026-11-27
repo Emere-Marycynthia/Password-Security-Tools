@@ -53,4 +53,5 @@ All practical activities were conducted for educational purposes in a controlled
 
 ## Author
 
+Emere Marycynthia Chioma
 Cybersecurity Practical Project
